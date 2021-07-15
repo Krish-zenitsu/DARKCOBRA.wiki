@@ -1,0 +1,3 @@
+ᴡᴇʟᴄᴏᴍᴇ ᴛᴏ ᴛʜᴇ ᴋʀɪꜱʜɴᴀ ᴡɪᴋɪ``
+HELLO GUYS ....
+I am @Broken_Zenitsu
